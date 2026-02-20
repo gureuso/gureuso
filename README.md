@@ -3,7 +3,7 @@
 <h3 align="center"> 👋 Hi there 👋 </h3>
 <p align="center">
 People call me gureuso or alex! <br>
-My job is Server Developer/Freelancer/Tutor.
+Hi, I am freelancer with python, js
 </p>
 <h3 align="center">📚 Technology Stack 📚</h3>
 <p align="center">
