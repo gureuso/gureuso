@@ -5,15 +5,6 @@
   People call me alex! <br>
   Hi, I am a freelancer with python, js
 </p>
-<p>
-  ✅ Graduated from Sunrin Internet High School <br>
-  ✅ Managed 2.5 million users and operated global servers at first company <br>
-  ✅ Authored "처음 배우는 플라스크 웹 프로그래밍" <br>
-  ✅ Worked as a Blockchain/Server Engineer at SuperWalk <br>
-  ✅ Korea University's Data Campus teacher <br>
-  ✅ Blockchain mentor for Chonnam National University's WE-Meet program <br>
-  ✅ Authored "핸즈온 FastAPI"
-</p>
 <h3 align="center">📚 Technology Stack 📚</h3>
 <p align="center">
   <img src="https://img.shields.io/badge/-PYHTON-blue"/>&nbsp
