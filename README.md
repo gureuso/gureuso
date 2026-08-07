@@ -2,8 +2,15 @@
 
 <h3 align="center"> 👋 Hi there 👋 </h3>
 <p align="center">
-People call me gureuso or alex! <br>
-Hi, I am freelancer with python, js
+  People call me alex! <br>
+  Hi, I am a freelancer with python, js <br><br>
+  ✅ Graduated from Sunrin Internet High School
+  ✅ Managed 2.5 million users and operated global servers at first company
+  ✅ Authored "처음 배우는 플라스크 웹 프로그래밍"
+  ✅ Worked as a Blockchain/Server Engineer at SuperWalk
+  ✅ Korea University's Data Campus teacher
+  ✅ Blockchain mentor for Chonnam National University's WE-Meet program
+  ✅ Authored "핸즈온 FastAPI"
 </p>
 <h3 align="center">📚 Technology Stack 📚</h3>
 <p align="center">
