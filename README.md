@@ -12,8 +12,8 @@ Hi, I am freelancer with python, js
   <br>
   <img src="https://img.shields.io/badge/-FastAPI-blue"/>&nbsp
   <img src="https://img.shields.io/badge/-Flask-blue"/>&nbsp
-  <img src="https://img.shields.io/badge/-Nodejs-yellow"/>
-  <img src="https://img.shields.io/badge/-React-yellow"/>
+  <img src="https://img.shields.io/badge/-Nest.js-yellow"/>
+  <img src="https://img.shields.io/badge/-Next.js-yellow"/>
 </p>
 
 ![footer](https://capsule-render.vercel.app/api?type=slice&color=B6DCB6&height=150&section=footer)
