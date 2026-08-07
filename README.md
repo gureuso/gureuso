@@ -5,7 +5,7 @@
   People call me alex! <br>
   Hi, I am a freelancer with python, js
 </p>
-<p align="center">
+<p>
   ✅ Graduated from Sunrin Internet High School <br>
   ✅ Managed 2.5 million users and operated global servers at first company <br>
   ✅ Authored "처음 배우는 플라스크 웹 프로그래밍" <br>
